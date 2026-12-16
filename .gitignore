@@ -1,0 +1,26 @@
+# Publish the mod sources only. Local game copies, saves, decompiled references,
+# experimental utilities, binaries and dependency caches stay outside Git.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/install.ps1
+!/vi.json
+!/requirements.txt
+!/src/
+/src/*
+!/src/Denpa/
+/src/Denpa/*
+!/src/Denpa/*.cs
+!/tools/
+/tools/*
+!/tools/denpa.ps1
+!/tools/viet_hoa.py
+!/docs/
+/docs/*
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/title.png
+!/docs/screenshots/home.png
+!/docs/screenshots/live.png
+!/docs/screenshots/rhythm.png
