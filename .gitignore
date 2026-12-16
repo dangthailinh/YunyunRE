@@ -4,6 +4,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/CHANGELOG.md
 !/install.ps1
 !/vi.json
 !/requirements.txt
@@ -16,6 +17,11 @@
 /tools/*
 !/tools/denpa.ps1
 !/tools/viet_hoa.py
+!/installer/
+/installer/*
+!/installer/*.cs
+!/installer/*.py
+!/installer/*.manifest
 !/docs/
 /docs/*
 !/docs/screenshots/
